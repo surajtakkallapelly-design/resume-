@@ -96,28 +96,33 @@
           <h3 class="category-heading">Languages & Core</h3>
           <div class="skill-chips">
             <span class="chip">Python</span>
-            <span class="chip">HTML5 / CSS3</span>
+            <span class="chip">Java</span>
             <span class="chip">JavaScript (ES6+)</span>
+            <span class="chip">SQL</span>
+            <span class="chip">HTML5 / CSS3</span>
             <span class="chip">C / C++</span>
             <span class="chip">Data Structures</span>
           </div>
         </div>
         <div class="skills-category">
-          <h3 class="category-heading">Cloud & Systems</h3>
+          <h3 class="category-heading">Cloud & Frameworks</h3>
           <div class="skill-chips">
-            <span class="chip">AWS Cloud Services</span>
-            <span class="chip">S3 Static Hosting</span>
-            <span class="chip">Cloud Management</span>
-            <span class="chip">IAM & Cloud Security</span>
+            <span class="chip">Spring Boot 3</span>
+            <span class="chip">Flask</span>
+            <span class="chip">React</span>
+            <span class="chip">AWS S3 Hosting</span>
+            <span class="chip">MySQL / SQLite</span>
             <span class="chip">Git / GitHub</span>
           </div>
         </div>
         <div class="skills-category">
           <h3 class="category-heading">Development Focus</h3>
           <div class="skill-chips">
-            <span class="chip">Frontend Design</span>
-            <span class="chip">Backend Automation</span>
-            <span class="chip">Database Basics</span>
+            <span class="chip">Full-Stack Development</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">Spring Data JPA</span>
+            <span class="chip">OCR Automation</span>
+            <span class="chip">Workspace Isolation</span>
             <span class="chip">Linux CLI</span>
           </div>
         </div>
@@ -170,65 +175,87 @@
 
     <!-- Projects Section -->
     <section id="projects" class="projects-section scroll-reveal">
-      <h2 class="section-title">Academic & Cloud Projects</h2>
+      <h2 class="section-title">Academic & Full-Stack Projects</h2>
       <div class="projects-grid">
         <article class="project-card">
           <div class="project-preview">
             <div class="project-icon-box">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </div>
           </div>
           <div class="project-body">
-            <h3 class="project-name">AWS Serverless Hosting Pipeline</h3>
+            <h3 class="project-name">CloudVault: Secure Cloud Storage Platform</h3>
             <p class="project-description">
-              Configured a serverless file-hosting architecture using Amazon S3 for static assets, fronted by custom permissions and configurations for cloud deployments.
+              Developed a secure, multi-tenant cloud storage engine featuring dynamic directory management, direct-to-storage upload pipelines, and automatic version recovery.
             </p>
-            <div class="project-tags">
-              <span class="tag">AWS S3</span>
-              <span class="tag">Cloud Management</span>
-              <span class="tag">HTML / CSS</span>
-            </div>
-            <a href="https://github.com/surajtakkallapelly-design" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View AWS Serverless project details">Explore on GitHub →</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-preview">
-            <div class="project-icon-box">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
-            </div>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name">Python Task Automation Utilities</h3>
-            <p class="project-description">
-              Created a suite of custom Python scripts designed to automate directory maintenance, compile project files, and format code configurations.
-            </p>
+            <ul class="project-bullets" style="margin-top: 0.5rem; margin-bottom: 1.25rem; padding-left: 1.25rem; font-size: 0.9rem; color: var(--text-muted); line-height: 1.45; list-style-type: disc;">
+              <li>Designed client-side direct S3 uploads via pre-signed PUT URLs, bypass-routing server memory and reducing CPU utilization by 85%.</li>
+              <li>Implemented stateless session control and user workspace isolation utilizing JWT verification and custom Flask middleware.</li>
+              <li>Engineered recursive directory tree rendering using an indexed adjacency list schema in SQLite, executing tree generation in under 2ms.</li>
+            </ul>
             <div class="project-tags">
               <span class="tag">Python</span>
-              <span class="tag">Automation</span>
-              <span class="tag">Scripting</span>
+              <span class="tag">Flask</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">React</span>
+              <span class="tag">AWS S3</span>
             </div>
-            <a href="https://github.com/surajtakkallapelly-design" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Python Automation project details">Explore on GitHub →</a>
+            <a href="https://github.com/surajtakkallapelly-design/cloudvault" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View CloudVault project details">Explore on GitHub →</a>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-preview">
             <div class="project-icon-box">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 8h10"/><path d="M7 12h5"/></svg>
             </div>
           </div>
           <div class="project-body">
-            <h3 class="project-name">Responsive Glassmorphism Resume</h3>
+            <h3 class="project-name">Zero Cost POS: Android Point of Sale System</h3>
             <p class="project-description">
-              A high-fidelity developer portfolio using clean, responsive HTML and custom CSS properties with theme-toggling capabilities.
+              Built a full-stack Android Point of Sale application for small businesses to manage products, generate invoices, and track daily sales — deployable as a standalone APK with zero infrastructure cost.
             </p>
+            <ul class="project-bullets" style="margin-top: 0.5rem; margin-bottom: 1.25rem; padding-left: 1.25rem; font-size: 0.9rem; color: var(--text-muted); line-height: 1.45; list-style-type: disc;">
+              <li>Architected a Supabase (PostgreSQL) backend with real-time data sync and deployed a Deno Edge Function to serve dynamic HTML invoice receipts shared via WhatsApp deep links.</li>
+              <li>Implemented camera and gallery-based product image management using expo-image-picker, with secure cloud storage and instant UI preview.</li>
+              <li>Configured EAS Build to compile and distribute a production-grade Android APK and Play Store AAB entirely in the cloud, requiring zero local build environment.</li>
+            </ul>
             <div class="project-tags">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS Variables</span>
-              <span class="tag">JavaScript</span>
+              <span class="tag">React Native</span>
+              <span class="tag">Expo</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Deno</span>
+              <span class="tag">EAS Build</span>
             </div>
-            <a href="https://github.com/surajtakkallapelly-design" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Resume project details">Explore on GitHub →</a>
+            <a href="https://github.com/surajtakkallapelly-design/zero-cost-pos" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Zero Cost POS project details">Explore on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview">
+            <div class="project-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8H8"/><path d="M16 12H8"/><path d="M13 16H8"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">ScanSpend: AI-Powered Expense Automator</h3>
+            <p class="project-description">
+              Built an intelligent receipt parsing and expense tracking web platform that automates invoice processing and aggregates spending analytics.
+            </p>
+            <ul class="project-bullets" style="margin-top: 0.5rem; margin-bottom: 1.25rem; padding-left: 1.25rem; font-size: 0.9rem; color: var(--text-muted); line-height: 1.45; list-style-type: disc;">
+              <li>Integrated Tess4J (Tesseract OCR library) on the Spring Boot backend to automatically extract date, vendor, and amount from receipt images.</li>
+              <li>Structured secure role-based endpoint mapping in Spring Boot 3 using Spring Security with stateless JWT configurations.</li>
+              <li>Constructed an interactive client dashboard with React and Chart.js to render monthly reports and visual spending breakdown graphs.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot 3</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">React</span>
+              <span class="tag">Tesseract OCR</span>
+            </div>
+            <a href="https://github.com/surajtakkallapelly-design" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View ScanSpend project details">Explore on GitHub →</a>
           </div>
         </article>
       </div>
